@@ -1,0 +1,149 @@
+{
+ "nome": "Fluxo Acelerador KORVIL",
+ "dona": "Apocalipse",
+ "conector": "K-ONECTOR/KOD Conector",
+ "base_aberta": "GitHub Actions + actions/deploy-pages",
+ "sem_segredo_no_repo": true,
+ "gatilhos": [
+  {
+   "n": 1,
+   "nome": "Push dispara"
+  },
+  {
+   "n": 2,
+   "nome": "Checkout pega arquivos"
+  },
+  {
+   "n": 3,
+   "nome": "Configure Pages prepara"
+  },
+  {
+   "n": 4,
+   "nome": "Upload empacota"
+  },
+  {
+   "n": 5,
+   "nome": "Deploy publica"
+  },
+  {
+   "n": 6,
+   "nome": "Concorrencia evita trava"
+  },
+  {
+   "n": 7,
+   "nome": "K-ONECTOR ligando tudo"
+  },
+  {
+   "n": 8,
+   "nome": "Reconhecer pedido"
+  },
+  {
+   "n": 9,
+   "nome": "Fila por prioridade"
+  },
+  {
+   "n": 10,
+   "nome": "Token do cofre (so no aparelho/cofre, nunca no repo)"
+  },
+  {
+   "n": 11,
+   "nome": "Conferir erro antes"
+  },
+  {
+   "n": 12,
+   "nome": "Postar no repo certo"
+  },
+  {
+   "n": 13,
+   "nome": "Avisar no index"
+  },
+  {
+   "n": 14,
+   "nome": "Reconhecer IA responsavel"
+  },
+  {
+   "n": 15,
+   "nome": "Evitar duplicar arquivo"
+  },
+  {
+   "n": 16,
+   "nome": "Nao mexer no original"
+  },
+  {
+   "n": 17,
+   "nome": "Versao unica nas tres"
+  },
+  {
+   "n": 18,
+   "nome": "Cache limpo ao abrir"
+  },
+  {
+   "n": 19,
+   "nome": "Midia pesada sob demanda"
+  },
+  {
+   "n": 20,
+   "nome": "Tentar de novo se falhar"
+  },
+  {
+   "n": 21,
+   "nome": "Registro do que fez"
+  },
+  {
+   "n": 22,
+   "nome": "Prioridade faz agora"
+  },
+  {
+   "n": 23,
+   "nome": "Voltar atras se der erro"
+  },
+  {
+   "n": 24,
+   "nome": "Acesso direto ja permitido pelo dono (sem segredo no repo)"
+  },
+  {
+   "n": 25,
+   "nome": "KOD + Conector automatico"
+  },
+  {
+   "n": 26,
+   "nome": "Repositorios se reconhecendo"
+  },
+  {
+   "n": 27,
+   "nome": "Ponte entre todas as IAs"
+  },
+  {
+   "n": 28,
+   "nome": "Permissao ja salva no cofre"
+  },
+  {
+   "n": 29,
+   "nome": "Nao criar arquivo repetido"
+  },
+  {
+   "n": 30,
+   "nome": "Lembrar sem repetir"
+  },
+  {
+   "n": 31,
+   "nome": "Escolher pasta certa sozinho"
+  },
+  {
+   "n": 32,
+   "nome": "Juntar edicoes sem conflito"
+  },
+  {
+   "n": 33,
+   "nome": "Celular, PC e Escrituario juntos"
+  },
+  {
+   "n": 34,
+   "nome": "Avisar so quando terminar"
+  },
+  {
+   "n": 35,
+   "nome": "Reconhecimento/analisador mestre: ler todos os repos/arquivos, evitar e corrigir erros, verificar logicas"
+  }
+ ]
+}
